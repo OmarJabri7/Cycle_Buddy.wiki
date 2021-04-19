@@ -8,8 +8,10 @@
 </p>
 
 <p align="center">
-  <img height = 400 src="https://github.com/OmarJabri7/Cycle_Buddy/blob/main/Images/diagram/Concept.png">    
+  <img height = 400 src="https://github.com/OmarJabri7/Cycle_Buddy/blob/main/Images/diagram/Concept.png">
+  <br><br>  
+  <b>Figure 2: System design concept</b>
 </p>
 <br>  
-<b>Figure 2: System design concept</b>
+
 <br><br><br />
