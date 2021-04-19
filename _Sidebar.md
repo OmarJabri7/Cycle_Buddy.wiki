@@ -1,7 +1,7 @@
 ## Introduction
 * [About](https://github.com/OmarJabri7/Cycle_Buddy/wiki/Home)
-* [Circuit]()
-* [System Overview]()
+* [Circuit](https://github.com/OmarJabri7/Cycle_Buddy/wiki/Circuit)
+* [System Overview](https://github.com/OmarJabri7/Cycle_Buddy/wiki/Over view)
 
 ## Cycle Buddy
 * [Software](https://github.com/OmarJabri7/Cycle_Buddy/wiki/Software)
