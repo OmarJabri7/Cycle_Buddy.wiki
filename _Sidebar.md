@@ -10,4 +10,4 @@
 
 ## Information
 * [Learn more about us](https://github.com/OmarJabri7/Cycle_Buddy/wiki/Contact)
-* [Twitter link]() 
+* [Twitter link](https://twitter.com/buddy_cycle) 
