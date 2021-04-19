@@ -21,7 +21,7 @@ The information about our group members:
 ⭐️<strong>other social medias:<strong>
     <br><br>
     <a href="https://www.youtube.com/channel/UC4mHw6LXU8YYIvdZxgI5Btw"><img src="https://github.com/Yifan-Xie/Yifan-Xie.github.io/blob/main/docs/images/Youtube_logo.png" width="40"></a>&nbsp;&nbsp;&nbsp;&nbsp;
-    <a href="https://hackaday.io/project/179217-cycle-buddy"><img src="images/hackaday.png" width="40"></a>&nbsp;&nbsp;&nbsp;&nbsp;
+    <a href="https://hackaday.io/project/179217-cycle-buddy"><img src="https://github.com/Yifan-Xie/Yifan-Xie.github.io/blob/main/docs/images/hackaday.png" width="40"></a>&nbsp;&nbsp;&nbsp;&nbsp;
     <a href="https://twitter.com/buddy_cycle"><img src="https://github.com/Yifan-Xie/Yifan-Xie.github.io/blob/main/docs/images/Twitter_logo.png" width="40"></a>&nbsp;&nbsp;&nbsp;&nbsp;
     <a href="https://github.com/OmarJabri7/Cycle_Buddy"><img src="https://github.com/Yifan-Xie/Yifan-Xie.github.io/blob/main/docs/images/Octocat.png" width="45"></a>&nbsp;&nbsp;&nbsp;&nbsp;
     <br />
