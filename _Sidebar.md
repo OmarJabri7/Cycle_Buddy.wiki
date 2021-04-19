@@ -1,6 +1,5 @@
 ## Introduction
 * [About](https://github.com/OmarJabri7/Cycle_Buddy/wiki/Home)
-* [Other platform](https://hackaday.io/project/179217-cycle-buddy)
 
 ## Cycle Buddy
 * [Software](https://github.com/OmarJabri7/Cycle_Buddy/wiki/Software)
