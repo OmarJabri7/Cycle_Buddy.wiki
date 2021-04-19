@@ -1,3 +1,5 @@
+<img src="https://github.com/OmarJabri7/Cycle_Buddy/blob/main/Images/logo/Logo.png" alt="Logo" >
+
 We are a group of graduate students currently studying at the University of Glasgow.  This GitHub page represents our coursework for Real-Time Embedded Programming Project supervised by Dr. Bernd Porr and Dr. Nicholas Bailey. Our team is enriched by two members majoring in Robotics & Ai, one member majoring in Electronics and Electrical Engineering.<br>
 
 Our project, Cycle Buddy, is a system that detects cars that endanger everyday cyclists. <br>
